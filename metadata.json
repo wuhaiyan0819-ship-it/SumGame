@@ -1,0 +1,5 @@
+{
+  "name": "Max数字爆破",
+  "description": "A strategic number elimination game where you sum up blocks to reach the target and clear the board.",
+  "requestFramePermissions": []
+}
